@@ -1,9 +1,9 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'landslide',en,Hazard,#ff0000,#ff0000,3,0.1049139495724074
+'landslide',en,Hazard,#ff0000,#ff0000,3,0.09383551213654628
 'landslide rain',en,Causes,#00ffff,#00ffff,2,0.0909183952050859
 'landslide road',en,Impacts,#ffff00,#ffff00,3,0.0723537727791472
 'rockfall',en,Hazard,#ff0000,#ff0000,1,0.0625814666493164
-'landslide death',en,Impacts,#ffff00,#ffff00,2,0.051942147483044245
+'landslide death',en,Impacts,#ffff00,#ffff00,2,0.0519421474830442
 'rock fall',en,Hazard,#ff0000,#ff0000,3,0.0365338088960494
 'landslide protection',en,Adaptation,#0000ff,#0000ff,2,0.0246881523744596
 'landslide charity',en,Mitigation,#00ff00,#00ff00,1,0.0061361979117022
